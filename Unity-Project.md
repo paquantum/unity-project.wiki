@@ -8,6 +8,8 @@ Unity와 Oculus Quest2를 사용하여 VR로 개발했습니다.
 <img width="766" alt="포폴img1_1" src="https://user-images.githubusercontent.com/22573366/144397171-03e7ec0e-80a8-4d06-8e2d-dc58a1aaae0b.png">
 
 
+***
+
 2. 디졸브 효과를 사용하여 진행도에 따라 행성 모습이 변하는 모습을 구현했습니다.
 <img width="750" alt="포폴img2_2" src="https://user-images.githubusercontent.com/22573366/144397297-8f1a5b8e-91ce-419d-ac3b-dd24a3d01701.png">
 
@@ -18,3 +20,4 @@ Unity와 Oculus Quest2를 사용하여 VR로 개발했습니다.
 
 4. 소설책 속 안에 있음을 보여주기 위해 책 애니메이션을 사용하고 각 Scene의 이미지를 다시 한 번 보여주도록 구현했습니다.
 <img width="1048" alt="포폴img4" src="https://user-images.githubusercontent.com/22573366/144397590-45029f2c-e63b-43cf-b2d0-2d5c8fb2c15f.png">
+***
