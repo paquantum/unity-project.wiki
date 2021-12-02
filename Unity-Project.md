@@ -24,4 +24,3 @@ Unity와 Oculus Quest2를 사용하여 VR로 개발했습니다.
 
 4. 소설책 속 안에 있음을 보여주기 위해 책 애니메이션을 사용하고 각 Scene의 이미지를 다시 한 번 보여주도록 구현했습니다.
 <img width="1048" alt="포폴img4" src="https://user-images.githubusercontent.com/22573366/144397590-45029f2c-e63b-43cf-b2d0-2d5c8fb2c15f.png">
-***
