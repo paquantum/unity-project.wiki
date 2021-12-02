@@ -14,9 +14,13 @@ Unity와 Oculus Quest2를 사용하여 VR로 개발했습니다.
 <img width="750" alt="포폴img2_2" src="https://user-images.githubusercontent.com/22573366/144397297-8f1a5b8e-91ce-419d-ac3b-dd24a3d01701.png">
 
 
+***
+
 3. 림라이트를 적용해서 불빛이 깜박거리도록 하여 사용자가 다음 진행할 곳을 유도하도록 구현했습니다.
 <img width="1033" alt="포폴img3" src="https://user-images.githubusercontent.com/22573366/144397549-85600779-c4d8-497d-aa03-68e00fdf50b0.png">
 
+
+***
 
 4. 소설책 속 안에 있음을 보여주기 위해 책 애니메이션을 사용하고 각 Scene의 이미지를 다시 한 번 보여주도록 구현했습니다.
 <img width="1048" alt="포폴img4" src="https://user-images.githubusercontent.com/22573366/144397590-45029f2c-e63b-43cf-b2d0-2d5c8fb2c15f.png">
